@@ -41,6 +41,18 @@ pomar
 Teclas: `↑↓←→` movem, `enter` detalha, `esc` volta, `ctrl+r` relê, `ctrl+c`
 sai. `pgup/pgdn` pulam páginas.
 
+## Popup no Herdr
+
+```toml
+[[keys.command]]
+key = "prefix+m"
+type = "popup"
+command = "pomar"
+description = "pomar: jardim dos repos"
+width = "92%"
+height = "85%"
+```
+
 ## Variáveis
 
 - `POMAR_DATA` — outro retrato (padrão: o do `varre`).
