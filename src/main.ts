@@ -4,8 +4,22 @@ import { runApp } from "tui"
 import { createPomar } from "./app.ts"
 import { defaultDataPath, readGarden } from "./data.ts"
 
+const VERSION = "0.1.0"
+
+const HELP = `pomar — jardim ambiente dos repositórios
+
+uso:
+  pomar                 abre a TUI
+  pomar --version       mostra a versão
+  pomar --help          mostra esta ajuda`
+
+if (process.argv.includes("--help") || process.argv.includes("-h")) {
+  console.log(HELP)
+  process.exit(0)
+}
+
 if (process.argv.includes("--version") || process.argv.includes("-v")) {
-  console.log("pomar 0.1.0")
+  console.log(`pomar ${VERSION}`)
   process.exit(0)
 }
 
