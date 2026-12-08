@@ -4,7 +4,7 @@ import { runApp } from "tui"
 import { createPomar } from "./app.ts"
 import { defaultDataPath, readGarden } from "./data.ts"
 
-const VERSION = "0.1.0"
+import { VERSION } from "./version.ts"
 
 const HELP = `pomar — jardim ambiente dos repositórios
 
