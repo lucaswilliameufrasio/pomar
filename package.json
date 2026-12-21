@@ -17,7 +17,7 @@
     "pretypecheck": "node scripts/version.mjs"
   },
   "dependencies": {
-    "tui": "^0.2.1"
+    "tui": "^0.5.3"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
